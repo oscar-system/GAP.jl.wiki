@@ -6,7 +6,7 @@ This document describes the data conversions implemented by `GAPJulia`, as well 
 
 Data conversion is a delicate matter. On the one hand, it seems crucial for any interface between any two systems (but note that this is in fact often not quite true, more on that later). It is also highly useful for interactive experiments with the interface, and can be quite useful for automated regression tests. On the other hand, conversions can add a major overhead, both in terms of extra CPU usage as well as extra storage requirements.
 
-As a consequence, an otherwise well-written interface can be rendered effectively unusable by insisting on perform costly data conversions on any invocations; but equally so by not providing any needed conversions. The guiding principles we describe next are meant to help us steer away of these pitfalls.
+As a consequence, an otherwise well-written interface can be rendered effectively unusable by insisting on performing costly data conversions on any invocations; but equally so by not providing any needed conversions. The guiding principles we describe next are meant to help us steer away of these pitfalls.
 
 
 ## Guiding principles
